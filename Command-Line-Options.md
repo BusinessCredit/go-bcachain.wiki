@@ -1,3 +1,4 @@
+```
 ./bcachain-2.1 --help
 NAME:
    bcachain-2.1 - BCAChain command line
@@ -155,3 +156,4 @@ MISC OPTIONS:
 
 COPYRIGHT:
    Copyright 2018-2019 BCAChain
+```
